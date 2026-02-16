@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="https://www.instagram.com/ileoni_machado/">
+            <img src="imgs/instagram.png" alt="Instagram">
+        </a>
+        <!-- <img src="imgs/whatsapp.png" alt="Whatsapp"> -->
+        <a
+            href="https://github.com/ileoni"
+            target="_blank"
+        >
+            <img src="imgs/github.png" alt="Github">
+        </a>
+        <a
+            href="https://www.linkedin.com/in/igor-leoni"
+            target="_blank"
+        >
+            <img src="imgs/linkedin.png" alt="Linkedin">
+        </a>
+        <!-- <img src="imgs/gmail.png" alt="Gmail"> -->
+    </header>
+    
+    <main>
+        <div id="divCapa">
+            <div id="imgCapa"></div>
+    
+            <div id="divTxtsCapa">
+                <h1>IGOR LEONI</h1>
+                <p id="pDesenvolvedor">Desenvolvedor</p>
+            </div>
+        </div>
+
+        <span id="spanLinhaCapa"></span>
+    
+        <p id="pSobreMin">Sobre mim</p>
+        <p id="pDescSobreMin">
+            Meu nome é Igor Leoni
+            Sou Desenvolvedor com experiência em back-end e fullstack, atuando em projetos web, Tenho formação técnica em Informática (QI Faculdades) e graduação em Análise e Desenvolvimento de Sistemas (Unisinos – trancada).
+        </p>
+    
+        <a id="btnCurriculo" href="">Baixar currículo (PDF)</a>
+
+        <span class="spanLinha"></span>
+
+        <p id="pEA">EXPERIÊNCIA ACADÊMICA</p>
+        <p id="pCliqueProjetos">Clique para acessar</p>
+
+        <div class="gridEA">
+            <div
+                class="divEA"
+                data-modal-target="faculdade"
+                onclick="abrirModal(this)"
+            >
+                <div>
+                    <p>Unisinos</p>
+                    <svg
+                            width="200px"
+                            height="200px"
+                            viewBox="0 0 200 200"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <!-- Telhado -->
+                            <polygon
+                                points="50,50 150,50 100,10"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+
+                            <!-- Corpo do Prédio -->
+                            <rect
+                                x="50"
+                                y="50"
+                                width="100"
+                                height="100"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+
+                            <!-- Porta -->
+                            <rect
+                                x="90"
+                                y="110"
+                                width="20"
+                                height="40"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+
+                            <!-- Janelas -->
+                            <rect
+                                x="60"
+                                y="60"
+                                width="20"
+                                height="20"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+                            <rect
+                                x="120"
+                                y="60"
+                                width="20"
+                                height="20"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+                            <rect
+                                x="60"
+                                y="90"
+                                width="20"
+                                height="20"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+                            <rect
+                                x="120"
+                                y="90"
+                                width="20"
+                                height="20"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+
+                            <!-- Bandeira -->
+                            <line
+                                x1="100"
+                                y1="10"
+                                x2="100"
+                                y2="30"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+                            <polygon
+                                points="100,10 120,20 100,30"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+                    </svg>
+                </div>
+            
+                <p class="pNomeEA">Faculdade</p>
+                <p class="pDescEA">
+                    Graduação Incompleto | Análise e Desenvolvimento de Sistemas 2019 - o momento
+                </p>
+            
+            </div>
+            <div
+                class="divEA"
+                data-modal-target="tecnico"
+                onclick="abrirModal(this)"
+            >
+                <div>
+                    <p>Escolas e Faculdades QI</p>
+                    <svg
+                            width="200px"
+                            height="200px"
+                            viewBox="0 0 200 200"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <!-- Telhado -->
+                            <polygon
+                                points="50,50 150,50 100,10"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+
+                            <!-- Corpo do Prédio -->
+                            <rect
+                                x="50"
+                                y="50"
+                                width="100"
+                                height="100"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+
+                            <!-- Porta -->
+                            <rect
+                                x="90"
+                                y="110"
+                                width="20"
+                                height="40"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+
+                            <!-- Janelas -->
+                            <rect
+                                x="60"
+                                y="60"
+                                width="20"
+                                height="20"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+                            <rect
+                                x="120"
+                                y="60"
+                                width="20"
+                                height="20"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+                            <rect
+                                x="60"
+                                y="90"
+                                width="20"
+                                height="20"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+                            <rect
+                                x="120"
+                                y="90"
+                                width="20"
+                                height="20"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+
+                            <!-- Bandeira -->
+                            <line
+                                x1="100"
+                                y1="10"
+                                x2="100"
+                                y2="30"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+                            <polygon
+                                points="100,10 120,20 100,30"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+                    </svg>
+                </div>
+            
+                <p class="pNomeEA">Técnico</p>
+                <p class="pDescEA">
+                    Durante o curso Técnico em Informática, desenvolvi uma formação sólida e prática nas principais áreas relacionadas ao desenvolvimento de software, banco de dados, redes e sistemas computacionais. O curso foi dividido em dois ciclos, totalizando uma ampla carga horária voltada à preparação técnica e ao entendimento aprofundado das tecnologias e processos que envolvem a área da informática.
+No primeiro ciclo, adquiri base teórica e prática em fundamentos essenciais da computação. Estudei Banco de Dados I, abordando conceitos de modelagem, normalização e linguagens SQL. Em Lógica de Programação, aprendi a estruturar algoritmos e aplicar raciocínio lógico na resolução de problemas. As disciplinas de Matemática Aplicada à Informática e Fundamentos de Hardware contribuíram para uma compreensão detalhada dos componentes físicos e matemáticos utilizados em sistemas computacionais. Também tive contato com Automação de Escritório e Internet I, que me proporcionaram habilidades em ferramentas de produtividade, redes e comunicação digital. A disciplina de Inglês Técnico foi fundamental para a leitura e compreensão de documentação técnica e termos utilizados no dia a dia da programação.
+No segundo ciclo, aprofundei meus conhecimentos em desenvolvimento de software e infraestrutura. Nas disciplinas de Linguagem de Programação Visual, Linguagem de Programação Web e Linguagem de Programação Mobile, aprimorei minhas habilidades práticas em diferentes ambientes e paradigmas de programação, compreendendo desde o desenvolvimento desktop até aplicações para web e dispositivos móveis. Em Banco de Dados II e Linguagem de Banco de Dados, aprofundei o uso de SQL e técnicas de integração entre aplicações e bases de dados. A disciplina de Análise e Projeto de Software Orientado a Objeto me proporcionou uma visão clara sobre arquitetura de software, modelagem UML e princípios de orientação a objetos.
+Também tive disciplinas voltadas à infraestrutura e à convivência organizacional, como Sistemas Operacionais e Servidores, Fundamentos de Redes e Conectividade, e Relações Humanas nas Organizações, que ajudaram a desenvolver tanto o conhecimento técnico quanto as habilidades interpessoais necessárias em ambientes corporativos. Em Computação Gráfica, adquiri noções sobre tratamento de imagens, design digital e representação visual, ampliando minha percepção estética para o desenvolvimento de interfaces mais atrativas.
+Ao longo do curso, participei de aulas práticas e teóricas que me permitiram compreender o ciclo completo de desenvolvimento de sistemas — desde a concepção e análise até a implementação e manutenção. Essa formação me proporcionou uma base sólida para atuar na área de desenvolvimento front-end e back-end, com domínio de linguagens de programação, bancos de dados e boas práticas de análise de sistemas.
+                </p>
+            </div>
+        </div>
+
+        <p id="pEA">EXPERIÊNCIA PROFISSIONAL</p>
+        <p id="pCliqueProjetos">Clique para acessar</p>
+
+        <div class="gridEA">
+            <div
+                class="divEA"
+                data-modal-target="canoas-tec"
+                onclick="abrirModal(this)"
+            >
+                <div>
+                    <p>Fundação CanoasTec</p>
+                    <svg
+                        width="200px"
+                        height="200px"
+                        viewBox="0 0 200 150"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+                        <!-- Moldura da Tela -->
+                        <rect
+                            x="20"
+                            y="10"
+                            width="160"
+                            height="100"
+                            rx="5"
+                            fill="white"
+                            stroke="black"
+                            stroke-width="2"
+                        />
+
+                        
+                        <rect
+                            x="30"
+                            y="20"
+                            width="140"
+                            height="80"
+                            rx="3"
+                            fill="none"
+                            stroke="black"
+                            stroke-width="1"
+                        />
+
+                        <rect
+                            x="10"
+                            y="110"
+                            width="180"
+                            height="20"
+                            rx="3"
+                            fill="white"
+                            stroke="black"
+                            stroke-width="2"
+                        />
+
+                        <rect
+                            x="90"
+                            y="120"
+                            width="20"
+                            height="6"
+                            rx="2"
+                            fill="white"
+                            stroke="black"
+                            stroke-width="1"
+                        />
+                    </svg>
+                </div>
+            
+                <p class="pNomeEA">AGO/19 à JUN/20</p>
+                <p class="pDescEA">
+                    CanoasTec — Suporte Técnico N2 (6 meses) / Desenvolvedor Fullstack (1 ano)
+
+                    Minha trajetória na fundação CanoasTec foi uma das mais enriquecedoras da minha carreira. Iniciei como estagiário de Suporte Técnico N2, realizando manutenção, avaliação e suporte de equipamentos. Após seis meses, fui convidado a integrar a equipe de Desenvolvimento, onde atuei por um ano.
+
+                    Durante esse período, trabalhei com metodologias ágeis (Scrum), participando de dailies, reuniões de satisfação, dojos e pesagem de tickets. Também atuei nos ambientes de desenvolvimento, homologação e produção, garantindo estabilidade e qualidade nas entregas. Essa experiência reforçou minha compreensão do ciclo completo de desenvolvimento e meu compromisso com a excelência técnica.
+                </p>
+            </div>
+            <div
+                class="divEA"
+                data-modal-target="multti"
+                onclick="abrirModal(this)"
+            >
+                <div>
+                    <p>MULTTI</p>
+                    <svg
+                        width="200px"
+                        height="200px"
+                        viewBox="0 0 200 150"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+                        <!-- Moldura da Tela -->
+                        <rect
+                            x="20"
+                            y="10"
+                            width="160"
+                            height="100"
+                            rx="5"
+                            fill="white"
+                            stroke="black"
+                            stroke-width="2"
+                        />
+
+                        
+                        <rect
+                            x="30"
+                            y="20"
+                            width="140"
+                            height="80"
+                            rx="3"
+                            fill="none"
+                            stroke="black"
+                            stroke-width="1"
+                        />
+
+                        <rect
+                            x="10"
+                            y="110"
+                            width="180"
+                            height="20"
+                            rx="3"
+                            fill="white"
+                            stroke="black"
+                            stroke-width="2"
+                        />
+
+                        <rect
+                            x="90"
+                            y="120"
+                            width="20"
+                            height="6"
+                            rx="2"
+                            fill="white"
+                            stroke="black"
+                            stroke-width="1"
+                        />
+                    </svg>
+                </div>
+            
+                <p class="pNomeEA">JUL/20 à OUT/20</p>
+                <p class="pDescEA">
+                    Criação e manutenção de sistemas.Minha breve passagem pela Multti foi marcada por grandes aprendizados. Atuei durante o período da pandemia, em regime de home office, o que me proporcionou uma visão mais realista sobre as demandas e desafios de um desenvolvedor no mercado. Apesar da falta de suporte técnico adequado ao meu nível de experiência na época, esse período foi essencial para meu amadurecimento profissional e para desenvolver autonomia na resolução de problemas.
+                </p>
+            </div>
+            <div
+                class="divEA"
+                data-modal-target="medialine"
+                onclick="abrirModal(this)"
+            >
+                <div>
+                    <p>Medialine</p>
+                    <svg
+                        width="200px"
+                        height="200px"
+                        viewBox="0 0 200 150"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+                        <!-- Moldura da Tela -->
+                        <rect
+                            x="20"
+                            y="10"
+                            width="160"
+                            height="100"
+                            rx="5"
+                            fill="white"
+                            stroke="black"
+                            stroke-width="2"
+                        />
+
+                        
+                        <rect
+                            x="30"
+                            y="20"
+                            width="140"
+                            height="80"
+                            rx="3"
+                            fill="none"
+                            stroke="black"
+                            stroke-width="1"
+                        />
+
+                        <rect
+                            x="10"
+                            y="110"
+                            width="180"
+                            height="20"
+                            rx="3"
+                            fill="white"
+                            stroke="black"
+                            stroke-width="2"
+                        />
+
+                        <rect
+                            x="90"
+                            y="120"
+                            width="20"
+                            height="6"
+                            rx="2"
+                            fill="white"
+                            stroke="black"
+                            stroke-width="1"
+                        />
+                    </svg>
+                </div>
+            
+                <p class="pNomeEA">ABR/22 à JAN/23</p>
+                <p class="pDescEA">
+                    Na Medialine, tive uma adaptação rápida e mais liberdade criativa para desenvolver soluções. Atuei tanto na criação de novos sistemas quanto na manutenção e melhoria de sistemas existentes. Apesar de ser um período desafiador — com equipe reduzida e alta urgência nos projetos — consegui aprimorar minhas habilidades técnicas e fortalecer minha capacidade de entrega sob pressão.
+                </p>
+            </div>
+        </div>
+        
+        <p class="pLinguagens">Linguagens</p>
+        <div class="gridLinguagem">
+            <div class="divLinguagem">
+                <p>TypeScript</p>
+            </div>
+            <div class="divLinguagem">
+                <p>JavaScript</p>
+            </div>
+            <div class="divLinguagem">
+                <p>PHP</p>
+            </div>
+        </div>
+        <p class="pLinguagens">Tecnologias que uso no Front-end</p>
+        <div class="gridLinguagem">
+            <div class="divLinguagem">
+                <p>React</p>
+            </div>
+            <div class="divLinguagem">
+                <p>Tailwindcss</p>
+            </div>
+            <div class="divLinguagem">
+                <p>CSS</p>
+            </div>
+            <div class="divLinguagem">
+                <p>HTML</p>
+            </div>
+        </div>
+    
+        <p class="pLinguagens">Tecnologias que uso no Back-end</p>
+        <div class="gridLinguagem">
+            <div class="divLinguagem">
+                <p>Express JS</p>
+            </div>
+            <div class="divLinguagem">
+                <p>Node</p>
+            </div>
+            <div class="divLinguagem">
+                <p>Laravel</p>
+            </div>
+        </div>
+    
+        <p class="pLinguagens">Extras</p>
+        <div class="gridLinguagem">
+            <div class="divLinguagem">
+                <p>NPM</p>
+            </div>
+            <div class="divLinguagem">
+                <p>MySQL</p>
+            </div>
+            <div class="divLinguagem">
+                <p>Vite</p>
+            </div>
+            <div class="divLinguagem">
+                <p>Git</p>
+            </div>
+            <div class="divLinguagem">
+                <p>Figma</p>
+            </div>
+        </div>
+
+
+        <p id="pProjetos">Projetos</p>
+        <p id="pCliqueProjetos">Clique para acessar</p>
+        <div class="gridEA">
+            <a
+                class="aDivEA"
+                href="https://ileoni.github.io/portfolio/"
+                target="_blank"
+            >
+                <div class="divEA">
+                    <div>
+                        <p>Portifolio em React</p>
+                        <svg
+                            width="200px"
+                            height="200px"
+                            viewBox="0 0 200 150"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <rect
+                                x="20"
+                                y="10"
+                                width="160"
+                                height="100"
+                                rx="5"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+
+                            <rect
+                                x="30"
+                                y="20"
+                                width="140"
+                                height="80"
+                                rx="3"
+                                fill="none"
+                                stroke="black"
+                                stroke-width="1"
+                            />
+
+                            <rect
+                                x="10"
+                                y="110"
+                                width="180"
+                                height="20"
+                                rx="3"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+
+                            <rect
+                                x="90"
+                                y="120"
+                                width="20"
+                                height="6"
+                                rx="2"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="1"
+                            />
+                        </svg>
+                    </div>
+                
+                    <p class="pDescEA">
+                        Portifolio desenvolvido com a biblioteca react
+                    </p>
+                </div>
+            </a>
+            <a
+                class="aDivEA"
+                href="https://ileoni.github.io/react-pokeapi/"
+                target="_blank"
+            >
+                <div class="divEA">
+                    <div>
+                        <p>Pokedex</p>
+                        <svg
+                            width="200px"
+                            height="200px"
+                            viewBox="0 0 200 150"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <rect
+                                x="20"
+                                y="10"
+                                width="160"
+                                height="100"
+                                rx="5"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+                            
+                            <rect
+                                x="30"
+                                y="20"
+                                width="140"
+                                height="80"
+                                rx="3"
+                                fill="none"
+                                stroke="black"
+                                stroke-width="1"
+                            />
+
+                            <rect
+                                x="10"
+                                y="110"
+                                width="180"
+                                height="20"
+                                rx="3"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="2"
+                            />
+
+                            <rect
+                                x="90"
+                                y="120"
+                                width="20"
+                                height="6"
+                                rx="2"
+                                fill="white"
+                                stroke="black"
+                                stroke-width="1"
+                            />
+                        </svg>
+                    </div>
+                
+                    <p class="pDescEA">
+                        Projeto desenvolvido com a biblioteca React, e consumindo a API https://pokeapi.co/.
+                    </p>
+                </div>
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Unisinos -->
+    <div id="faculdade" class="divInfo">
+        <div class="divBtnFechar">
+            <div></div>
+            <div></div>
+        </div>
+        <p class="pNomeInfo">Faculdade Unisinos</p>
+        <p class="pDescInfo">
+            Graduação Incompleto | Análise e Desenvolvimento de Sistemas 2019 - o momento
+        </p>
+    </div>
+
+    <!-- Escolas e faculdade QI -->
+    <div id="tecnico" class="divInfo">
+        <div class="divBtnFechar">
+            <div></div>
+            <div></div>
+        </div>
+        <p class="pNomeInfo">Técnico em Informática</p>
+        <p class="pDescInfo">
+            Durante o curso Técnico em Informática, desenvolvi uma formação sólida e prática nas principais áreas relacionadas ao desenvolvimento de software, banco de dados, redes e sistemas computacionais. O curso foi dividido em dois ciclos, totalizando uma ampla carga horária voltada à preparação técnica e ao entendimento aprofundado das tecnologias e processos que envolvem a área da informática.
+            No primeiro ciclo, adquiri base teórica e prática em fundamentos essenciais da computação. Estudei Banco de Dados I, abordando conceitos de modelagem, normalização e linguagens SQL. Em Lógica de Programação, aprendi a estruturar algoritmos e aplicar raciocínio lógico na resolução de problemas. As disciplinas de Matemática Aplicada à Informática e Fundamentos de Hardware contribuíram para uma compreensão detalhada dos componentes físicos e matemáticos utilizados em sistemas computacionais. Também tive contato com Automação de Escritório e Internet I, que me proporcionaram habilidades em ferramentas de produtividade, redes e comunicação digital. A disciplina de Inglês Técnico foi fundamental para a leitura e compreensão de documentação técnica e termos utilizados no dia a dia da programação.
+            No segundo ciclo, aprofundei meus conhecimentos em desenvolvimento de software e infraestrutura. Nas disciplinas de Linguagem de Programação Visual, Linguagem de Programação Web e Linguagem de Programação Mobile, aprimorei minhas habilidades práticas em diferentes ambientes e paradigmas de programação, compreendendo desde o desenvolvimento desktop até aplicações para web e dispositivos móveis. Em Banco de Dados II e Linguagem de Banco de Dados, aprofundei o uso de SQL e técnicas de integração entre aplicações e bases de dados. A disciplina de Análise e Projeto de Software Orientado a Objeto me proporcionou uma visão clara sobre arquitetura de software, modelagem UML e princípios de orientação a objetos.
+            Também tive disciplinas voltadas à infraestrutura e à convivência organizacional, como Sistemas Operacionais e Servidores, Fundamentos de Redes e Conectividade, e Relações Humanas nas Organizações, que ajudaram a desenvolver tanto o conhecimento técnico quanto as habilidades interpessoais necessárias em ambientes corporativos. Em Computação Gráfica, adquiri noções sobre tratamento de imagens, design digital e representação visual, ampliando minha percepção estética para o desenvolvimento de interfaces mais atrativas.
+            Ao longo do curso, participei de aulas práticas e teóricas que me permitiram compreender o ciclo completo de desenvolvimento de sistemas — desde a concepção e análise até a implementação e manutenção. Essa formação me proporcionou uma base sólida para atuar na área de desenvolvimento front-end e back-end, com domínio de linguagens de programação, bancos de dados e boas práticas de análise de sistemas.
+        </p>
+    </div>
+
+    
+    <!-- multti -->
+    <div id="multti" class="divInfo">
+        <div class="divBtnFechar">
+            <div></div>
+            <div></div>
+        </div>
+        <p class="pNomeInfo">Multti</p>
+        <p class="pDescInfo">
+            Criação e manutenção de sistemas.Minha breve passagem pela Multti foi marcada por grandes aprendizados. Atuei durante o período da pandemia, em regime de home office, o que me proporcionou uma visão mais realista sobre as demandas e desafios de um desenvolvedor no mercado. Apesar da falta de suporte técnico adequado ao meu nível de experiência na época, esse período foi essencial para meu amadurecimento profissional e para desenvolver autonomia na resolução de problemas.
+        </p>
+    </div>
+
+    <!-- medialine -->
+    <div id="medialine" class="divInfo">
+        <div class="divBtnFechar">
+            <div></div>
+            <div></div>
+        </div>
+        <p class="pNomeInfo">Medialine</p>
+        <p class="pDescInfo">
+            Na Medialine, tive uma adaptação rápida e mais liberdade criativa para desenvolver soluções. Atuei tanto na criação de novos sistemas quanto na manutenção e melhoria de sistemas existentes. Apesar de ser um período desafiador — com equipe reduzida e alta urgência nos projetos — consegui aprimorar minhas habilidades técnicas e fortalecer minha capacidade de entrega sob pressão.
+        </p>
+    </div>
+   
+    <!-- CanoasTec -->
+    <div id="canoas-tec" class="divInfo">
+        <div class="divBtnFechar">
+            <div></div>
+            <div></div>
+        </div>
+        <p class="pNomeInfo">CanoasTec</p>
+        <p class="pDescInfo">
+            CanoasTec — Suporte Técnico N2 (6 meses) / Desenvolvedor Fullstack (1 ano)
+
+            Minha trajetória na fundação CanoasTec foi uma das mais enriquecedoras da minha carreira. Iniciei como estagiário de Suporte Técnico N2, realizando manutenção, avaliação e suporte de equipamentos. Após seis meses, fui convidado a integrar a equipe de Desenvolvimento, onde atuei por um ano.
+
+            Durante esse período, trabalhei com metodologias ágeis (Scrum), participando de dailies, reuniões de satisfação, dojos e pesagem de tickets. Também atuei nos ambientes de desenvolvimento, homologação e produção, garantindo estabilidade e qualidade nas entregas. Essa experiência reforçou minha compreensão do ciclo completo de desenvolvimento e meu compromisso com a excelência técnica.
+        </p>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
